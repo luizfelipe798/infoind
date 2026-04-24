@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000000;
+    color: #fff;
+}
+
+header {
+    width: 100%;
+    background-color: #22212100;
+    color: #fff;
+    height: 100px;
+    padding-left: 50px;
+    padding-top: 10px;
+}
+
+.titulo-conteudo {
+    font-size: 35px;
+}
+
+.subtitulo-conteudo {
+    font-size: 15.5px;
+    margin-top: 15px;
+    display: inline;
+}
+
+header nav {
+    width: 50%;
+    margin-left: 40%;
+}
+
+header nav ul {
+    margin-top: -35px;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 8%;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 100%;
+}
+
+#info {
+    color: white;
+    width: 100%;
+    height: 650px;
+    margin-top: -100px;
+    background-image: url(img/Design\ sem\ nome.jpg);
+    background-size: cover;
+    padding-top: 200px;
+}
+
+.headline {
+    width: 50%;
+    padding-left: 50px;
+}
+
+.headline h1 {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.headline p {
+    font-size: 18px;
+}
+
+#btn1 {
+    width: 50%;
+    margin-top: 20px;
+    padding-left: 50px;
+}
+
+.btn {
+    display: inline-block;
+    text-align: center;
+    width: 150px;
+    height: 28px;
+    text-decoration: none;
+    background-color: #ffffff00;
+    border-radius: 7px;
+    border: 1.5px solid #fff;
+    font-weight: bold;
+    color: #ffffff;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #161616;
+}
+
+#sobre {
+    width: 100%;
+    padding-left: 40px;
+    margin-bottom: 150px;
+    border: 1px solid green;
+}
+
+.img-visual {
+    width: 50%;
+    height: 300px;
+    background-image: url(img/Design\ sem\ nome.jpg);
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.img-visual img {
+    width: 100%;
+    height: 300px;
+}
+
+.headline-right {
+    width: 50%;
+    margin-bottom: 100px;
+    margin-top: -265px;
+    margin-left: 50%;
+    padding-left: 50px;
+}
+
+.headline-right h1 {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.headline-right p {
+    font-size: 18px;
+}
+
+#programa {
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+#programa h2 {
+    font-size: 50px;
+}
