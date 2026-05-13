@@ -11,8 +11,10 @@
 </head>
 <body>
     <header>
-        <h1 class="titulo-conteudo">INFOIND</h1>
-        <h2 class="subtitulo-conteudo">IFSP Campus Birigui</h2>
+        <div>
+            <h1 class="titulo-conteudo">INFOIND</h1>
+            <h2 class="subtitulo-conteudo">IFSP Campus Birigui</h2>
+        </div>
         <nav>
             <ul>
                 <li><a href="#info">Início</a></li>
@@ -27,9 +29,8 @@
     <main>
         <section id="info">
             <div class="headline">
-                <h1>Semana Acadêmico IFSP-Birigui de 2026</h1>
-                <p>26 - 28 de Maio de 2026 - Auditório Principal</p>
-                <p>Explore inovações em tecnologia e educação!</p>
+                <h1>Semana Acadêmica IFSP-Birigui de 2026</h1>
+                <p>26 - 28 de Maio de 2026 - Auditório Principal. Explore inovações em tecnologia e educação!</p>
             </div>
             <div id="btn1">
                 <a href="#inscricao" class="btn">Inscreva-se Agora</a>
@@ -41,28 +42,34 @@
                 <img src="img/persons_lecture.jpg" alt="Pessoas em uma palestra dando aulas inteligentes">
             </div>
             <div class="headline-right">
-                <h1>Sobre o Evento</h1>
+                <h2>Sobre o Evento</h2>
                 <p>O Seminário Acadêmico do IFSP Birigui reúne estudantes, professores e profissionais para discutir avanços acadêmicos e tecnológicos. Um dia repleto de palestras inspiradoras e networking.</p>
             </div>
         </section>
 
         <section id="programa">
-            <h2>Programa</h2>
-            <ul>
-                <li><span class="horario">09:00</span> - Abertura</li>
-                <li><span class="horario">10:00</span> - Palestra 1: IA na Educação</li>
-                <li><span class="horario">14:00</span> - Palestra 2: Sustentabilidade</li>
-                <li><span class="horario">16:00</span> - Encerramento</li>
-            </ul>
+            <div class="headline-programa">
+                <h2>Programa do Evento</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><span class="horario">09:00 </span> <span class="animacao-li-programa">Abertura do evento Infoind</span></li>
+                    <li><span class="horario">10:00 </span> <span class="animacao-li-programa">Palestra 1: IA na Educação Infoind</li>
+                    <li><span class="horario">14:00 </span> <span class="animacao-li-programa">Palestra 2: Sustentabilidade no Infoind</span></li>
+                    <li><span class="horario">16:00 </span> <span class="animacao-li-programa">Encerramento do evento Infoind</span></li>
+                </ul>
+            </nav>
         </section>
 
         <section id="palestrantes">
-            <h2>Palestrantes</h2>
-            <div class="grid">
+            <div class="titulo-palestrantes">
+                <h2>Palestrantes</h2>
+            </div>
+            <div class="grid-palestrantes">
                 <article>
                     <img src="img/dr-joao-silva.jpg" alt="Dr. João Silva">
                     <h3>Dr. João Silva</h3>
-                    <p>Especialista em IA. Professor no IFSP</p>
+                    <p>Especialista em Inteligência Artificial. Professor no IFSP</p>
                 </article>
                 <article>
                     <img src="img/Profa. Maria Santos.jpg" alt="Profa. Maria Santos">
@@ -78,20 +85,25 @@
         </section>
 
         <section id="inscricao">
-            <h2>Inscrições</h2>
-            <p>Inscrições gratuitas até 20/10/2024. Preencha o formulário abaixo:</p>
-            <!-- Placeholder for form -->
-            <form style="max-width: 400px;">
-                <input type="text" placeholder="Digite seu nome" style="width:100%; margin-bottom:0.5rem; padding:0.5rem;" required>
-                <input type="email" placeholder="Digite seu email" style="width:100%; margin-bottom:0.5rem; padding:0.5rem;" required>
-                <button type="submit" class="btn" style="width:100%;">Enviar</button>
+            <div class="txt-headline-inscricao">
+                <h2>Inscrição</h2>
+            </div>
+            <form>
+                <div class="headline-inscricao">
+                    <p>Inscrições gratuitas até 20/10/2024. Preencha o formulário abaixo:</p>
+                </div>
+                <div class="form-group-inscricao">
+                    <input type="text" placeholder="Digite seu nome" style="width:100%; margin-bottom:0.5rem; padding:0.5rem;" required>
+                    <input type="email" placeholder="Digite seu email" style="width:100%; margin-bottom:0.5rem; padding:0.5rem;" required>
+                    <button type="submit" class="btn">Enviar</button>
+                </div>
             </form>
         </section>
     </main>
 
     <footer>
         <p><a href="#" style="color:white;">Contato</a> | <a href="#" style="color:white;">Redes Sociais</a></p>
-        <p>&copy; 2024 IFSP Campus Birigui. Todos os direitos reservados.</p>
+        <p>&copy; 2026 IFSP Campus Birigui. Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>
